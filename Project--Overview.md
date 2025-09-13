@@ -2,54 +2,60 @@
 
 ## Project Description
 
-The Simple Password Manager is a lightweight, user-friendly application designed to help individuals securely store and manage their passwords. It provides a reliable place to record login credentials so that users never have to worry about forgetting them. The focus is on simplicity, security, and ease of use.
+FamilyPass Manager is a comprehensive password management application designed specifically for families. It combines security, privacy, and collaboration, allowing multiple family members to manage passwords efficiently in one place. Parents act as administrators and have full control over shared access, enabling them to grant or restrict access to specific passwords as needed.
 
-Users can organize their credentials into categories, making it easy to find the right login information when needed. Each entry is encrypted locally, ensuring that sensitive data remains private and protected. The application is intended for personal use, allowing users to keep all their passwords in one safe place without relying on third-party cloud services.
+Individual users can create personal passwords that remain private and invisible to administrators, ensuring personal security while maintaining family collaboration. Passwords are organized into customizable categories, including a dedicated “Shared” category for passwords accessible to all family members. Other categories allow users to manage private passwords securely without exposure to admins.
 
-This tool is ideal for anyone who wants a secure and efficient way to manage passwords, from everyday personal accounts to small-scale usage scenarios. By keeping all passwords organized and protected, the Simple Password Manager helps users maintain better control over their digital security.
+The application emphasizes usability and safety by providing features such as secure storage, easy categorization, and selective sharing. FamilyPass Manager helps families streamline password management, protect sensitive information, and maintain both personal privacy and group collaboration seamlessly.
 
 ## Main goals
 
-The main goal of the Simple Password Manager is to provide users with a secure and convenient way to store and manage their passwords locally. The application focuses on simplicity, so users can quickly add, organize, and retrieve their credentials without unnecessary complexity.
+The main goal of FamilyPass Manager is to provide families with a secure and convenient way to store, organize, and share passwords. The application focuses on balancing privacy and collaboration, so family members can manage their credentials efficiently while maintaining control over shared access.
 
 ### Other important goals include:
 
-1. _**Security**_: Ensure that all password entries are encrypted locally, keeping sensitive data safe and private.
+1. _**Security:**_ Ensure that all passwords are encrypted locally and securely, keeping sensitive data safe for both individual users and shared accounts.
 
-1. _**Usability**_: Provide an intuitive interface that makes managing passwords easy for users of all experience levels.
+1. _**Family Collaboration:**_ Allow parents (administrators) to manage shared access and grant or restrict visibility for specific passwords, enabling safe and organized family password sharing.
 
-1. _**Organization**_: Allow users to categorize and structure their credentials, so that finding the right login information is quick and straightforward.
+1. _**Privacy for Individual Users:**_ Enable users to create private passwords that are invisible to administrators and other family members, ensuring personal security.
+
+1. _**Organization:**_ Provide flexible categorization, including a “Shared” category for family-accessible passwords and other categories for personal credentials, making it easy to find and manage login information.
+
+1. _**Usability:**_ Offer an intuitive and user-friendly interface so that all family members, regardless of technical experience, can manage passwords effectively.
 
 ## Key Outcomes
 
-**By using the Simple Password Manager, users can achieve several important outcomes:**
+**By the end of the project, the development team should achieve the following outcomes:**
 
-1. The application securely stores all passwords locally in an encrypted database.
+1. Implement secure storage of passwords with proper encryption for both personal and shared credentials.
 
-1. Users can easily add, edit, and delete password entries without errors.
+1. Develop a role-based access system, where parents act as administrators with the ability to manage shared passwords.
 
-1. Passwords can be organized and categorized, allowing quick retrieval.
+1. Implement functionality for individual users to create private passwords that remain invisible to administrators and other users.
 
-1. The interface is intuitive and visually consistent with the approved design.
+1. Create a categorization system for passwords, including a “Shared” category for family-wide access and personal categories for private passwords.
 
-1. All core features — adding, viewing, editing, deleting, and searching passwords — work correctly according to the requirements.
+1. Design and implement an intuitive, user-friendly interface that works consistently across all screens and functions.
 
-These outcomes ensure that the application not only helps users remember their passwords but also promotes secure and efficient management of their digital credentials.
+1. Ensure all core features — adding, editing, deleting, sharing, and searching passwords — are fully functional and meet the project requirements.
+
+1. Conduct thorough testing to verify security, usability, and correct functionality of all implemented features.
+
+These outcomes ensure that the development team delivers a secure, reliable, and user-friendly application that enables families to manage passwords efficiently while balancing privacy and shared access.
 
 ## Target Audience
 
-The Simple Password Manager is designed for a wide range of users who want a secure and convenient way to manage their passwords. This includes everyday computer users who need a reliable tool to store login credentials without relying on cloud services.
+FamilyPass Manager is designed for families and households who want a secure, convenient, and collaborative way to manage passwords. It allows multiple family members to store, organize, and selectively share credentials while maintaining individual privacy.
 
-It is particularly useful for individuals managing multiple accounts, allowing them to organize passwords by categories and quickly retrieve the needed information. Users who are concerned about privacy and want to keep their sensitive data under their control will benefit from the local encrypted storage.
+It is particularly useful for families managing multiple online accounts for banking, subscriptions, social media, and other digital services. Parents can oversee shared access, while children or other family members can manage their personal passwords securely.
 
-**This tool is especially valuable in the following areas:**
+**This tool is especially valuable in the following scenarios:**
 
-1. _**Education**_: Students and teachers managing multiple online accounts for courses, resources, and administrative platforms.
+1. _**Families with multiple members:**_ Households where parents want to control shared access while allowing personal password privacy for each family member.
 
-1. _**Small businesses**_: Employees and owners who need to manage credentials for various business applications and internal tools.
+1. _**Shared accounts management:**_ Families that use shared accounts for streaming services, utilities, or online shopping and need a secure way to grant selective access.
 
-1. _**Freelancers and remote workers**_: Professionals handling multiple client accounts, project management tools, and communication platforms.
+1. _**Digital safety for children and teens:**_ Helping younger family members manage their own passwords safely under parental supervision.
 
-1. _**General digital security**_: Anyone seeking to improve password hygiene and protect personal accounts from unauthorized access.
-
-Overall, the application is ideal for anyone who wants a simple, safe, and efficient way to manage personal credentials on their own device.
+Overall, the application is ideal for families who want a simple, safe, and organized way to manage both personal and shared passwords within a household.
