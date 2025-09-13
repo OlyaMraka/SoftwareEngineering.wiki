@@ -1,5 +1,3 @@
-# Technologies & Setup
-
 ## Technologies
 
 The Simple Password Manager is built using a modern, robust, and maintainable technology stack for both the desktop interface and the backend logic. The technologies are grouped by their roles:
