@@ -20,8 +20,6 @@ The main goal of the Simple Password Manager is to provide users with a secure a
 
 1. _**Organization**_: Allow users to categorize and structure their credentials, so that finding the right login information is quick and straightforward.
 
-1. _**Admin Features**_: Allow admins to manage users and monitor the system locally.
-
 ## Key Outcomes
 
 **By using the Simple Password Manager, users can achieve several important outcomes:**
