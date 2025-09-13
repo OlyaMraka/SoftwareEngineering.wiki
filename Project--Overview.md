@@ -14,13 +14,13 @@ The main goal of the Simple Password Manager is to provide users with a secure a
 
 ### Other important goals include:
 
-1. **Security**: Ensure that all password entries are encrypted locally, keeping sensitive data safe and private.
+1. _**Security**_: Ensure that all password entries are encrypted locally, keeping sensitive data safe and private.
 
-1. **Usability**: Provide an intuitive interface that makes managing passwords easy for users of all experience levels.
+1. _**Usability**_: Provide an intuitive interface that makes managing passwords easy for users of all experience levels.
 
-1. **Organization**: Allow users to categorize and structure their credentials, so that finding the right login information is quick and straightforward.
+1. _**Organization**_: Allow users to categorize and structure their credentials, so that finding the right login information is quick and straightforward.
 
-1. **Admin Features**: Allow admins to manage users and monitor the system locally.
+1. _**Admin Features**_: Allow admins to manage users and monitor the system locally.
 
 ## Key Outcomes
 
