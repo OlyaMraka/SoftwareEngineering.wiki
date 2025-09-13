@@ -77,3 +77,16 @@ The DAL handles all database operations and data persistence. It uses Entity Fra
 | Data/        | Contains the DbContext class and database configuration.                    |
 | Repositories/| Contains repository classes for interacting with the database.             |
 | Migrations/  | Contains EF Core migration files for database schema changes.               |
+
+```mermaid
+sequenceDiagram
+    User->>WPF Layer: Interacts with UI
+    WPF Layer->>Web API: Sends request
+    Web API->>BLL: Forward to Command/Query
+    BLL->>DAL: Request data
+    DAL->>Database: Query
+    Database-->>DAL: Data
+    DAL-->>BLL: Data
+    BLL-->>Web API: Processed result
+    Web API-->>WPF Layer: Response
+    WPF Layer-->>User: Display result
