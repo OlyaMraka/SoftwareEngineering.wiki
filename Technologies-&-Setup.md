@@ -31,6 +31,10 @@ The Simple Password Manager is built using a modern, robust, and maintainable te
 
 ## Architecture Overview
 
+### WPF Client (Frontend Layer)
+
+The WPF project serves as the frontend of the application, providing a desktop user interface for managing stored passwords. It communicates with the backend through HTTP requests to the Web API, while all business logic and database operations remain on the backend side.
+
 ### Backend Architecture Overview
 
 The backend of the Simple Password Manager is built using a three-layer (N-tier) architecture to ensure maintainability, scalability, and separation of concerns. The backend is divided into three main layers: the Presentation Layer (Web API project), the Business Logic Layer (BLL) (application services and rules), and the Data Access Layer (DAL) (database operations and persistence). Each layer has clearly defined responsibilities, allowing the backend to be more modular, testable, and easier to extend in the future.
