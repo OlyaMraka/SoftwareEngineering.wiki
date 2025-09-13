@@ -20,7 +20,7 @@ The main goal of the Simple Password Manager is to provide users with a secure a
 
 1. **Organization**: Allow users to categorize and structure their credentials, so that finding the right login information is quick and straightforward.
 
-1. **Reliability**: Maintain a dependable system where passwords are safely stored on the user’s device, without relying on cloud storage or external services.
+1. **Admin Features**: Allow admins to manage users and monitor the system locally.
 
 ## Key Outcomes
 
