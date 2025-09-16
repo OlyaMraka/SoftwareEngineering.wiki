@@ -1,4 +1,4 @@
-## Roles:
+## Roles
 
 In the system, different roles define the level of access and permissions each user has. Roles are designed to provide flexibility in managing the shared environment while ensuring security and accountability. By assigning specific roles, the system controls who can create, edit, or delete content, manage other users, and access sensitive information. The table below summarizes the roles available within the application and their corresponding privileges.
 
