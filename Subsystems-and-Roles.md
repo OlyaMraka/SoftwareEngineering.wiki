@@ -1,11 +1,13 @@
 ## Roles:
 
-| Role   | Description                                                                                          |
+In the system, different roles define the level of access and permissions each user has. Roles are designed to provide flexibility in managing the shared environment while ensuring security and accountability. By assigning specific roles, the system controls who can create, edit, or delete content, manage other users, and access sensitive information. The table below summarizes the roles available within the application and their corresponding privileges.
+
+| **Role**   | **Description**                                                                                          |
 |--------|------------------------------------------------------------------------------------------------------|
-| Owner  | The owner of a specific “Shared” group can add, change, delete passwords, add and remove members, add admins and remove admins, and destroy the group |
-| Admin  | Assistant to the owner of a specific “Shared” group, who can add, change, delete passwords, add and remove members |
-| Member | A subscriber to a specific “Shared” group who can retrieve passwords from that group                  |
-| User   | A user who can save their own passwords, edit passwords and create a group where they will become the Owner |
+| **Owner**  | The owner of a specific “Shared” group can add, change, delete passwords, add and remove members, add admins and remove admins, and destroy the group |
+| **Admin**  | Assistant to the owner of a specific “Shared” group, who can add, change, delete passwords, add and remove members |
+| **Member** | A subscriber to a specific “Shared” group who can retrieve passwords from that group                  |
+| **User**   | A user who can save their own passwords, edit passwords and create a group where they will become the Owner |
 
 ```mermaid
 flowchart LR
@@ -17,3 +19,15 @@ flowchart LR
             end
         end
     end
+```
+
+## Subsystems
+
+The system is organized into several logical subsystems, each responsible for a specific set of functionalities. This modular structure ensures that the application is easy to maintain, scalable, and allows for efficient management of features. By separating responsibilities into distinct subsystems, developers can focus on individual components without affecting the entire system, while users benefit from a clear and intuitive interface. The following table describes the main subsystems of the application and their core functions.
+
+| **Subsystem**              | **Description**                                                                 |
+|-----------------------------|---------------------------------------------------------------------------------|
+| **Accounts Subsystem**      | Responsible for creating the family account, adding and managing family members, assigning roles (owner, member). |
+| **Passwords Subsystem**     | Provides adding, editing, searching, and deleting passwords, as well as convenient access to them. |
+| **Password Categories Subsystem** | Allows grouping passwords into categories (banking, social networks, education, etc.) for user convenience. |
+| **Security Subsystem**      | Implements data encryption, user authentication, and access control to passwords depending on roles. |
