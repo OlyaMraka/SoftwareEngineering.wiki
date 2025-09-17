@@ -37,4 +37,19 @@ The system is organized into several logical subsystems, each responsible for a 
 ## Roles and subsystems correlation table
 
 | **№** | **Role**          | **Subsistems**                 |
+|-------|-------------------|--------------------------------|
 | **1** | Member            | Passwords Access Subsystem     |
+| **1** | Admin             | Passwords Access Subsystem     |
+| **2** | Admin             | Passwords Subsystem            |
+| **3** | Admin             | Accounts Subsystem (just members) |
+| **4** | Admin             | Security Subsystem             |
+| **5** | Admin             | Password Categories Subsystem  |
+| **1** | Owner             | Passwords Access Subsystem     |
+| **2** | Owner             | Passwords Subsystem            |
+| **3** | Owner             | Accounts Subsystem (admins and members) |
+| **4** | Owner             | Security Subsystem             |
+| **5** | Owner             | Password Categories Subsystem  |
+| **1** | User              | Creating Subsystem             |
+| **2** | User              | Passwords Subsystem            |
+| **3** | User              | Passwords Access Subsystem     |
+| **4** | User              | Password Categories Subsystem  |
