@@ -36,20 +36,18 @@ The system is organized into several logical subsystems, each responsible for a 
 
 ## Roles and subsystems correlation table
 
-| **№** | **Role** | **Subsystem** |
-|-------|----------|---------------|
-| **1** | Member   | Passwords Access Subsystem |
-| **1** | Admin    | Passwords Access Subsystem |
-| **2** |          | Passwords Edit Subsystem |
-| **3** |          | Accounts Subsystem (just members) |
-| **4** |          | Security Subsystem |
-| **5** |          | Password Categories Subsystem |
-| **1** | Owner    | Passwords Access Subsystem |
-| **2** |          | Passwords Edit Subsystem |
-| **3** |          | Accounts Subsystem (admins and members) |
-| **4** |          | Security Subsystem |
-| **5** |          | Password Categories Subsystem |
+| **№** | **Role** | **Subsystem** | **Description** |
+|-------|----------|---------------|-----------------|
+| **1** | Member   | Passwords Access Subsystem | Provides access to the passwords. |
+| **1** | Admin    | Accounts Subsystem (just members) | Adding and managing family members. |
+| **2** |          | Passwords Edit Subsystem | Edit passwords and do operations on them. |
+| **3** |          | Passwords Access Subsystem | Provides access to the passwords. |
+| **4** |          | Password Categories Subsystem | 
+| **1** | Owner    | Accounts Subsystem (admins and members) | Adding and managing family members and assigning role admin. |
+| **2** |          | Passwords Edit Subsystem | Edit passwords and do operations on them. |
+| **3** |          | Passwords Access Subsystem | Provides access to the passwords. | 
+| **4** |          | Password Categories Subsystem | 
 | **1** | User     | Creating Subsystem |
-| **2** |          | Passwords Edit Subsystem |
-| **3** |          | Passwords Access Subsystem |
+| **2** |          | Passwords Edit Subsystem | Edit passwords and do operations on them. |
+| **3** |          | Passwords Access Subsystem | Provides access to the passwords. |
 | **4** |          | Password Categories Subsystem |
