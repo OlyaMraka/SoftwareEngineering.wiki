@@ -40,7 +40,7 @@ The system is organized into several logical subsystems, each responsible for a 
 |-------|-------------------|--------------------------------|
 | **1** | Member            | Passwords Access Subsystem     |
 | **1** | Admin             | Passwords Access Subsystem     |
-| **2** |-------------------| Passwords Subsystem            |
+| **2** | Admin             | Passwords Subsystem            |
 | **3** | Admin             | Accounts Subsystem (just members) |
 | **4** | Admin             | Security Subsystem             |
 | **5** | Admin             | Password Categories Subsystem  |
