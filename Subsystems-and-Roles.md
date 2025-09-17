@@ -27,7 +27,7 @@ The system is organized into several logical subsystems, each responsible for a 
 
 | **Subsystem**              | **Description**                                                                 |
 |-----------------------------|---------------------------------------------------------------------------------|
-| **Accounts Subsystem**      | Responsible for creating the family account, adding and managing family members, assigning roles (owner, member). |
+| **Creating Subsystem**      | Responsible for creating the family account and assigning the role owner. |
 | **Passwords Subsystem**     | Provides adding, editing, searching, and deleting passwords, as well as convenient access to them. |
 | **Password Categories Subsystem** | Allows grouping passwords into categories (banking, social networks, education, etc.) for user convenience. |
 | **Security Subsystem**      | Implements data encryption, user authentication, and access control to passwords depending on roles. |
