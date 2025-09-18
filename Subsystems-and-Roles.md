@@ -29,9 +29,8 @@ The system is organized into several logical subsystems, each responsible for a 
 |------------------------------------|-------------------------------------------------------------------------------------------------------------|
 | **Creating Subsystem**             | Responsible for creating the family account and assigning the role owner.                                   |
 | **Accounts Subsystem**             | Responsible for adding and managing family members.                                                         |
-| **Roles Edit Subsystem**           | Responsible for assigning roles admin and member.                                                           |
+| **User Managment**                 | Responsible for creating new users, editing users, assigning roles                                          |
 | **Passwords Edit Subsystem**       | Provides adding, editing, searching, and deleting passwords, as well as convenient access to them.          |
-| **Passwords Access Subsystem**     | Provides access to the passwords.                                                                           |
 | **Passwords Categories Subsystem** | Allows grouping passwords into categories (banking, social networks, education, etc.) for user convenience. |
 | **Security Subsystem**             | Implements data encryption, user authentication, and access control to passwords.                           |
 
@@ -39,18 +38,39 @@ The system is organized into several logical subsystems, each responsible for a 
 
 | **№** |  **Role**  |         **Subsystem**          |             **Description**               |
 |-------|------------|--------------------------------|-------------------------------------------|
-| **1** | **Member** | Passwords Access Subsystem     | Provides access to the passwords.         |
-| **1** | **Admin**  | Accounts Subsystem             | Adding and managing family members.       |
-| **2** |            | Passwords Edit Subsystem       | Edit passwords and do operations on them. |
-| **3** |            | Passwords Access Subsystem     | Provides access to the passwords.         |
-| **4** |            | Passwords Categories Subsystem | Grouping passwords into categories.       |
-| **1** | **Owner**  | Accounts Subsystem             | Adding and managing family members.       |
-| **2** |            | Roles Edit Subsystem           | Assigning roles admin and member.         |
-| **3** |            | Passwords Edit Subsystem       | Edit passwords and do operations on them. | 
-| **4** |            | Passwords Access Subsystem     | Provides access to the passwords.         | 
-| **5** |            | Passwords Categories Subsystem | Grouping passwords into categories.       |
-| **1** | **User**   | Creating Subsystem             | Creating the family account.              |
-| **2** |            | Passwords Edit Subsystem       | Edit passwords and do operations on them. |
-| **3** |            | Passwords Access Subsystem     | Provides access to the passwords.         |
-| **4** |            | Passwords Categories Subsystem | Grouping passwords into categories.       |
-| **5** |            | Security Subsystem             | Protects and encrypts information.        |
+| **1** | **User**   | Accounts Subsystem             | Log in                                    |
+|       |            |                                | Log out                                   |
+| **2** | **Admin**  | Accounts Subsystem             | Log in                                    |
+|       |            |                                | Log out                                   |
+|       |            | User Managment Subsystem       | Delete User                               |
+|       |            |                                | Create User: set name, surname, email,    | 
+|       |            |                                | Edit User: set role                       |
+|       |            | Passwords Edit Subsystem       | Create Password: set email, phone number, password, username|
+|       |            |                                | Update Password: set email, phone number, password, username|
+|       |            |                                | Delete Password                           |
+|       |            |                                | View passwords                            |
+|       |            | Password Category Managment System| Create Category: set title|
+|       |            | Password Category Managment System| Update Category: set title|
+|       |            | Password Category Managment System| Delete Category|
+|       |            | Password Category Managment System| View categories|
+| **3** | **Owner**  | Accounts Subsystem             | Log in                                    |
+|       |            |                                | Log out                                   |
+|       |            |                                | Create account                            |
+|       |            | User Managment Subsystem       | Delete User                               |
+|       |            |                                | Create User: set name, surname, email,    | 
+|       |            |                                | Edit User: set role                       |
+|       |            | Passwords Edit Subsystem       | Create Password: set email, phone number, password, username|
+|       |            |                                | Update Password: set email, phone number, password, username|
+|       |            |                                | Delete Password                           |
+|       |            |                                | View passwords                            |
+|       |            | Password Category Managment System| Create Category: set title|
+|       |            | Password Category Managment System| Update Category: set title|
+|       |            | Password Category Managment System| Delete Category|
+|       |            | Password Category Managment System| View categories|
+| **4** | **Member** | Passwords Edit Subsystem       | Create Password: set email, phone number, password, username|
+|       |            |                                | Update Password: set email, phone number, password, username|
+|       |            |                                | Delete Password                           |
+|       |            |                                | View passwords                            |
+|       |            | Accounts Subsystem             | Log in                                    |
+|       |            |                                | Log out                                   |
+|       |            | Password Category Managment System| View categories|
