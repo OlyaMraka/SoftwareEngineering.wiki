@@ -36,41 +36,51 @@ The system is organized into several logical subsystems, each responsible for a 
 
 ## Roles and subsystems correlation table
 
-| **№** |  **Role**  |         **Subsystem**          |             **Description**               |
-|-------|------------|--------------------------------|-------------------------------------------|
-| **1** | **User**   | Accounts Subsystem             | Log in                                    |
-|       |            |                                | Log out                                   |
-| **2** | **Admin**  | Accounts Subsystem             | Log in                                    |
-|       |            |                                | Log out                                   |
-|       |            | User Managment Subsystem       | Delete User                               |
-|       |            |                                | Create User: set name, surname, email,    | 
-|       |            |                                | Edit User: set role                       |
-|       |            | Passwords Edit Subsystem       | Create Password: set email, phone number, password, username|
-|       |            |                                | Update Password: set email, phone number, password, username|
-|       |            |                                | Delete Password                           |
-|       |            |                                | View passwords                            |
-|       |            | Password Category Managment System| Create Category: set title|
-|       |            | Password Category Managment System| Update Category: set title|
-|       |            | Password Category Managment System| Delete Category|
-|       |            | Password Category Managment System| View categories|
-| **3** | **Owner**  | Accounts Subsystem             | Log in                                    |
-|       |            |                                | Log out                                   |
-|       |            |                                | Create account                            |
-|       |            | User Managment Subsystem       | Delete User                               |
-|       |            |                                | Create User: set name, surname, email,    | 
-|       |            |                                | Edit User: set role                       |
-|       |            | Passwords Edit Subsystem       | Create Password: set email, phone number, password, username|
-|       |            |                                | Update Password: set email, phone number, password, username|
-|       |            |                                | Delete Password                           |
-|       |            |                                | View passwords                            |
-|       |            | Password Category Managment System| Create Category: set title|
-|       |            | Password Category Managment System| Update Category: set title|
-|       |            | Password Category Managment System| Delete Category|
-|       |            | Password Category Managment System| View categories|
-| **4** | **Member** | Passwords Edit Subsystem       | Create Password: set email, phone number, password, username|
-|       |            |                                | Update Password: set email, phone number, password, username|
-|       |            |                                | Delete Password                           |
-|       |            |                                | View passwords                            |
-|       |            | Accounts Subsystem             | Log in                                    |
-|       |            |                                | Log out                                   |
-|       |            | Password Category Managment System| View categories|
+| **№** |  **Role**  |         **Subsystem**             |             **Description**               |
+|-------|------------|-----------------------------------|-------------------------------------------|
+| **1** | **User**   | Accounts Managment Subsystem      | Log in                                    |
+|       |            |                                   | Log out                                   |
+| **2** | **Admin**  | Accounts Managment Subsystem      | Log in                                    |
+|       |            |                                   | Log out                                   |
+|       |            | User Managment Subsystem          | Delete User                               |
+|       |            |                                   | Create User: set name, surname, email,    | 
+|       |            |                                   | Edit User: set role                       |
+|       |            | Passwords Managment Subsystem     | Create Password in Private Category: set email, phone number, password, username|
+|       |            |                                   | Create Password in Public Category: set email, phone number, password, username|
+|       |            |                                   | Update Password in Private Category: set email, phone number, password, username|
+|       |            |                                   | Update Password in Public Category: set email, phone number, password, username|
+|       |            |                                   | Delete Password in Private Category       |
+|       |            |                                   | Delete Password in Public Category        |
+|       |            |                                   | View passwords                            |
+|       |            | Password Category Managment System| Create Category: set title                |
+|       |            |                                   | Update Category: set title                |
+|       |            |                                   | Delete Category                           |
+|       |            |                                   | View categories                           |
+| **3** | **Owner**  | Accounts Managment Subsystem      | Log in                                    |
+|       |            |                                   | Log out                                   |
+|       |            |                                   | Create account                            |
+|       |            | User Managment Subsystem          | Delete User                               |
+|       |            |                                   | Create User: set name, surname, email,    | 
+|       |            |                                   | Edit User: set role                       |
+|       |            |                                   | View users: Allows the owner of the community to view the list of registered users within the community.|
+|       |            | Passwords Managment Subsystem     | Create Password in Private Category: set email, phone number, password, username|
+|       |            |                                   | Create Password in Public Category: set email, phone number, password, username|
+|       |            |                                   | Update Password in Private Category: set email, phone number, password, username|
+|       |            |                                   | Update Password in Public Category: set email, phone number, password, username|
+|       |            |                                   | Delete Password in Private Category       |
+|       |            |                                   | Delete Password in Public Category        |
+|       |            |                                   | View passwords                            |
+|       |            | Password Category Managment System| Create Public Category: set title         |
+|       |            |                                   | Create Private Category: set title        |
+|       |            |                                   | Update Public Category: set title         |
+|       |            |                                   | Update Private Category: set title        |
+|       |            |                                   | Delete Category                           |
+|       |            |                                   | View categories                           |
+| **4** | **Member** | Passwords Managment Subsystem     | Create Password in Private Category: set email, phone number, password, username|
+|       |            |                                   | Update Password in Private Category: set email, phone number, password, username|
+|       |            |                                   | Delete Password in Private Category       |
+|       |            |                                   | View passwords in Private and Public Categories|
+|       |            | Accounts Managment Subsystem      | Log in                                    |
+|       |            |                                   | Log out                                   |
+|       |            | Password Category Managment System| View categories                           |
+|       |            |                                   | Create Private Category: set title        |
