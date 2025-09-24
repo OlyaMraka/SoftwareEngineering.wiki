@@ -38,54 +38,54 @@ The system is organized into several logical subsystems, each responsible for a 
 
 | **№** |  **Role**  |         **Subsystem**             |             **Description**               |
 |-------|------------|-----------------------------------|-------------------------------------------|
-| **1** | **User**   | Accounts Managment Subsystem      | Log in                                    |
+| **1** | **User**   | _Accounts Managment Subsystem_    | Log in                                    |
 |       |            |                                   | Log out                                   |
 |       |            |                                   | Create Personal Account                   |
 |       |            |                                   | Create Community Account                  |
-| **2** | **Admin**  | Accounts Managment Subsystem      | Log in                                    |
+| **2** | **Admin**  | _Accounts Managment Subsystem_    | Log in                                    |
 |       |            |                                   | Log out                                   |
-|       |            | User Managment Subsystem          | Update User: set role                     |
+|       |            | _User Managment Subsystem_        | Update User: set role                     |
 |       |            |                                   | View Users: view users and details about them|
-|       |            | Passwords Managment Subsystem     | Create Password in Private Category: set email, phone number, password, username|
+|       |            | _Passwords Managment Subsystem_   | Create Password in Private Category: set email, phone number, password, username|
 |       |            |                                   | Create Password in Public Category: set email, phone number, password, username|
 |       |            |                                   | Update Password in Private Category: set email, phone number, password, username|
 |       |            |                                   | Update Password in Public Category: set email, phone number, password, username|
 |       |            |                                   | Delete Password in Private Category       |
 |       |            |                                   | Delete Password in Public Category        |
 |       |            |                                   | View credentials in private and public categories|
-|       |            | Password Category Managment System| Create Private Category: set title        |
+|       |            |_Password Category Managment System_| Create Private Category: set title        |
 |       |            |                                   | Create Public Category: set title         |
 |       |            |                                   | Update Public Category: set title         |
 |       |            |                                   | Update Private Category: set title        |
 |       |            |                                   | Delete Public Category                    |
 |       |            |                                   | Delete Private Category                   |
 |       |            |                                   | View categories (private and public)      |
-| **3** | **Owner**  | Accounts Managment Subsystem      | Log in                                    |
+| **3** | **Owner**  | _Accounts Managment Subsystem_    | Log in                                    |
 |       |            |                                   | Log out                                   |
 |       |            |                                   | Create account                            |
-|       |            | User Managment Subsystem          | Delete User                               |
+|       |            | _User Managment Subsystem_        | Delete User                               |
 |       |            |                                   | Create User: set name, surname, email,    | 
 |       |            |                                   | Update User: set role                     |
 |       |            |                                   | View users: Allows the owner of the community to view the list of registered users within the community.|
-|       |            | Passwords Managment Subsystem     | Create Password in Private Category: set email, phone number, password, username|
+|       |            | _Passwords Managment Subsystem_   | Create Password in Private Category: set email, phone number, password, username|
 |       |            |                                   | Create Password in Public Category: set email, phone number, password, username|
 |       |            |                                   | Update Password in Private Category: set email, phone number, password, username|
 |       |            |                                   | Update Password in Public Category: set email, phone number, password, username|
 |       |            |                                   | Delete Password in Private Category       |
 |       |            |                                   | Delete Password in Public Category        |
 |       |            |                                   | View in Private and Public Categories     |
-|       |            | Password Category Managment System| Create Public Category: set title         |
+|       |            |_Password Category Managment System_| Create Public Category: set title         |
 |       |            |                                   | Create Private Category: set title        |
 |       |            |                                   | Update Public Category: set title         |
 |       |            |                                   | Update Private Category: set title        |
 |       |            |                                   | Delete Public Category                    |
 |       |            |                                   | Delete Private Category                   |
 |       |            |                                   | View categories (private and public)      |
-| **4** | **Member** | Passwords Managment Subsystem     | Create Password in Private Category: set email, phone number, password, username|
+| **4** | **Member** | _Passwords Managment Subsystem_   | Create Password in Private Category: set email, phone number, password, username|
 |       |            |                                   | Update Password in Private Category: set email, phone number, password, username|
 |       |            |                                   | Delete Password in Private Category       |
 |       |            |                                   | View passwords in Private and Public Categories|
-|       |            | Accounts Managment Subsystem      | Log in                                    |
+|       |            | _Accounts Managment Subsystem_    | Log in                                    |
 |       |            |                                   | Log out                                   |
-|       |            | Password Category Managment System| View categories                           |
+|       |            |_Password Category Managment System_| View categories                           |
 |       |            |                                   | Create Private Category: set title        |
