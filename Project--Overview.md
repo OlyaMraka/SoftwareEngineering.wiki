@@ -2,60 +2,62 @@
 
 ## Project Description
 
-FamilyPass Manager is a comprehensive password management application designed specifically for families. It combines security, privacy, and collaboration, allowing multiple family members to manage passwords efficiently in one place. Parents act as administrators and have full control over shared access, enabling them to grant or restrict access to specific passwords as needed.
+This project is a secure and user-friendly password manager designed to help users organize and store their confidential data. Each user can create custom categories to structure their personal passwords and access them through a clean and intuitive interface.
 
-Individual users can create personal passwords that remain private and invisible to administrators, ensuring personal security while maintaining family collaboration. Passwords are organized into customizable categories, including a dedicated “Shared” category for passwords accessible to all family members. Other categories allow users to manage private passwords securely without exposure to admins.
+Beyond individual use, the application also supports collaborative environments. Users can create communities—similar to channels in Telegram or Microsoft Teams—where members can build shared categories and store passwords visible to the entire group. This feature is intended for teams or organizations that need centralized access to shared credentials while maintaining strong security and access control.
 
-The application emphasizes usability and safety by providing features such as secure storage, easy categorization, and selective sharing. FamilyPass Manager helps families streamline password management, protect sensitive information, and maintain both personal privacy and group collaboration seamlessly.
+The system focuses on privacy, structured organization, and seamless collaboration, providing a modern solution for both personal and team-based password management.
 
 ## Main goals
 
-The main goal of FamilyPass Manager is to provide families with a secure and convenient way to store, organize, and share passwords. The application focuses on balancing privacy and collaboration, so family members can manage their credentials efficiently while maintaining control over shared access.
+1. Provide secure and structured password management for individual users through customizable categories and intuitive organization tools.
 
-### Other important goals include:
+1. Enable collaborative password sharing by allowing users to create communities where members can store and access shared credentials.
 
-1. _**Security:**_ Ensure that all passwords are encrypted locally and securely, keeping sensitive data safe for both individual users and shared accounts.
+1. Ensure strong data protection and access control, maintaining privacy for personal data while supporting secure group collaboration.
 
-1. _**Family Collaboration:**_ Allow parents (administrators) to manage shared access and grant or restrict visibility for specific passwords, enabling safe and organized family password sharing.
-
-1. _**Privacy for Individual Users:**_ Enable users to create private passwords that are invisible to administrators and other family members, ensuring personal security.
-
-1. _**Organization:**_ Provide flexible categorization, including a “Shared” category for family-accessible passwords and other categories for personal credentials, making it easy to find and manage login information.
-
-1. _**Usability:**_ Offer an intuitive and user-friendly interface so that all family members, regardless of technical experience, can manage passwords effectively.
+1. Deliver a clean, simple, and efficient user experience, making it easy for users to manage and retrieve passwords across both personal and shared spaces.
 
 ## Key Outcomes
 
 **By the end of the project, the development team should achieve the following outcomes:**
 
-1. Implement secure storage of passwords with proper encryption for both personal and shared credentials.
+1. Implement secure password storage using strong encryption for both personal credentials and those shared within communities.
 
-1. Develop a role-based access system, where parents act as administrators with the ability to manage shared passwords.
+1. Develop a robust role-based access control system, ensuring that community creators and moderators can manage shared categories and passwords, while regular members have restricted permissions.
 
-1. Implement functionality for individual users to create private passwords that remain invisible to administrators and other users.
+1. Provide full privacy for personal data, enabling users to create password categories and entries that are completely invisible to other users and unrelated communities.
 
-1. Create a categorization system for passwords, including a “Shared” category for family-wide access and personal categories for private passwords.
+1. Create a flexible categorization system, supporting personal categories, shared community categories, and smooth management of password organization.
 
-1. Design and implement an intuitive, user-friendly interface that works consistently across all screens and functions.
+1. Design and deliver an intuitive and consistent user interface that makes creating, accessing, and managing passwords simple across all screens and workflows.
 
-1. Ensure all core features — adding, editing, deleting, sharing, and searching passwords — are fully functional and meet the project requirements.
+1. Ensure reliable functionality of core features — adding, editing, deleting, sharing, grouping, and searching passwords — for both personal use and collaborative environments.
 
-1. Conduct thorough testing to verify security, usability, and correct functionality of all implemented features.
+1. Implement community features, including creation, membership management, shared password visibility, and secure collaboration.
 
-These outcomes ensure that the development team delivers a secure, reliable, and user-friendly application that enables families to manage passwords efficiently while balancing privacy and shared access.
+1. Conduct comprehensive testing to validate security mechanisms, data isolation, UI usability, and correct behavior of every feature under both personal and shared usage scenarios.
+
+These outcomes ensure that the team delivers a secure, scalable, and user-centered application that supports both private password management and collaborative credential sharing through communities.
 
 ## Target Audience
 
-FamilyPass Manager is designed for families and households who want a secure, convenient, and collaborative way to manage passwords. It allows multiple family members to store, organize, and selectively share credentials while maintaining individual privacy.
+1. Individuals who need a secure and organized way to store and manage their personal passwords.
 
-It is particularly useful for families managing multiple online accounts for banking, subscriptions, social media, and other digital services. Parents can oversee shared access, while children or other family members can manage their personal passwords securely.
+1. Small teams and workgroups that require shared access to common credentials for projects, tools, or internal resources.
+
+1. Communities or clubs that collaborate and need a centralized space for managing shared accounts.
+
+1. Organizations looking for a simple and secure solution to improve credential management and reduce the risks associated with password sharing through insecure channels.
 
 **This tool is especially valuable in the following scenarios:**
 
-1. _**Families with multiple members:**_ Households where parents want to control shared access while allowing personal password privacy for each family member.
+1. **_Teams working on shared projects:_** Groups that need centralized access to credentials for tools, environments, or shared resources, without exposing personal passwords.
 
-1. _**Shared accounts management:**_ Families that use shared accounts for streaming services, utilities, or online shopping and need a secure way to grant selective access.
+1. **_Communities with distributed responsibilities:_** Clubs, study groups, volunteer teams, or online communities where members need to store and access common accounts in a controlled and organized way.
 
-1. _**Digital safety for children and teens:**_ Helping younger family members manage their own passwords safely under parental supervision.
+1. **_Small businesses or startups:_** Companies that rely on multiple shared services (analytics tools, marketing platforms, infrastructure accounts) and need secure role-based access without resorting to unsafe methods like plain text messaging.
 
-Overall, the application is ideal for families who want a simple, safe, and organized way to manage both personal and shared passwords within a household.
+1. **_Individuals juggling personal and collaborative work:_** Users who want to keep their private passwords organized while also participating in shared spaces such as project teams or community groups.
+
+Overall, the application is ideal for anyone—from individuals to teams—who needs a secure, structured, and collaborative way to manage both personal and shared passwords.
